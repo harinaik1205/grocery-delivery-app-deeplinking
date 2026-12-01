@@ -8,7 +8,10 @@ app.get("/.well-known/assetlinks.json", (req, res) => {
 });
 
 app.get("/", (req, res) => {
-  res.send("Welcome To LocalMart");
+  res.send(`<div style="flex:1,justify-content:center, align-items:center, flex-direction:column, background-color:#A82A12;">
+    <h1 style="color:white;">Zesta</h1>
+    <p style="color:white;">Food & groceries, one app</p>
+  </div>`);
 });
 
 app.listen(process.env.PORT || 3000, () => {
