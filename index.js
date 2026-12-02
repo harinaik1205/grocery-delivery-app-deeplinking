@@ -7,6 +7,10 @@ app.get("/.well-known/assetlinks.json", (req, res) => {
   res.status(200).type("application/json").send(JSON.stringify(assetLinks));
 });
 
+app.get("/share=cart/:cartId", (req, res) => {
+  res.redirect(`https://play.google.com/store/apps`);
+});
+
 app.get("/", (req, res) => {
   res.send(`<!DOCTYPE html>
 <html>
